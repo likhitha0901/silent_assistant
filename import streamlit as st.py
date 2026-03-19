@@ -5,9 +5,10 @@ from PyPDF2 import PdfReader
 import openpyxl
 import csv
 import io
+import os
 from groq import Groq
 
-GROQ_API_KEY = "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" 
+GROQ_API_KEY = os.getenv("GROQ_API_KEY") 
 
 # ---------------------------------------------------------------------------
 # reading files
